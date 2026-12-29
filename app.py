@@ -81,7 +81,7 @@ Tum log khass chune gaye ho 🌙</p>
 <form method="post" action="/login">
 <input type="hidden" name="csrf" value="{{ csrf }}">
 <label>Username <input name="name" autocomplete="username" required maxlength="40"></label>
-<label>Password (kam se kam 6) <input name="password" type="password" autocomplete="current-password" required minlength="6" maxlength="128"></label>
+<label>Password (enter password) <input name="password" type="password" autocomplete="current-password" required minlength="6" maxlength="128"></label>
 <button>Raaz kholo ✨</button>
 <small>login your Instagram account for entry the primium group.</small>
 </form>
